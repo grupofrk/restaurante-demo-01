@@ -6,6 +6,12 @@ Site institucional fictício para um restaurante localizado em Porto de Galinhas
 
 Este projeto foi desenvolvido como parte do portfólio inicial do Grupo FRK, com foco em criar uma solução simples e profissional para restaurantes.
 
+## Link do projeto online
+
+Acesse o site publicado:
+
+https://grupofrk.github.io/restaurante-demo-01/
+
 ## Funcionalidades
 
 - Página inicial com banner
